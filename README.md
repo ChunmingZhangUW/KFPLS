@@ -1,4 +1,4 @@
-# Model averaging
+# Model averaging estimation for partially linear functional score models
 estimation for partially linear functional score models
 
 ======= README: Description for R Code =======
